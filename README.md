@@ -66,7 +66,7 @@ After that, add mods through the launcher. Running Create Blobset / Modify on to
 
 - "The game has been changed by another mod tool": in Steam, right-click Rugby League Live 4 > Properties > Installed Files > Verify integrity of game files, then press Refresh in the launcher.
 - Steam updated or verified the game after the mods went in: run the launcher and install again.
-- Anything else: the log is at `%LocalAppData%\RLL4ModLauncher\launcher.log`. Open an [issue](../../issues) and attach it.
+- **The game crashed or an install stopped:** in the launcher press **Report a problem** (top of the window, under "Game crashed?"). It makes one file on your Desktop; send that file to Dreskie or attach it to an [issue](../../issues). If you do not see the link, download the launcher again from this page - it was added in launcher 0.2.1.
 
 ## Credits
 

@@ -20,12 +20,18 @@
 
 ## Get it
 
-1. Go to [**Releases**](../../releases/latest) and download `RLL4-Mod-Launcher.exe` and `RLL4-Mod-Launcher.exe.config`.
-2. Put both in an empty folder on a drive with plenty of room (not inside the game folder).
-3. Close Rugby League Live 4, run the exe and press **DOWNLOAD + INSTALL**.
-4. Press **PLAY**.
+### You only download ONE file
 
-The first install downloads about 11 GB and takes a while. Leave the window open until it says Done.
+## [⬇ Download RLL4-Mod-Launcher.exe](../../releases/latest/download/RLL4-Mod-Launcher.exe)
+
+That's it. **The launcher downloads the whole mod from here by itself** and installs it. You never need to touch the other files on the Releases page (the big `full-...zip` files and `release.json` are what the launcher fetches for you).
+
+1. Download `RLL4-Mod-Launcher.exe` with the link above.
+2. Put it in a new, empty folder on a drive with plenty of room (not inside the game folder). The mod gets downloaded next to it.
+3. Close Rugby League Live 4 and run the exe. If Windows says "Windows protected your PC", click **More info** then **Run anyway** (the launcher isn't signed).
+4. Press **DOWNLOAD + INSTALL**, wait for Done, then press **PLAY**.
+
+The first time it downloads about 11 GB, so it takes a while. Leave the window open. Later updates are small and the launcher offers them when it opens.
 
 ### You need
 

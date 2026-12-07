@@ -13,7 +13,7 @@
 | **Kits** | 2026 kits, World Cup 2026 nations, Perth Bears (by Mat Galaxsi) and PNG Chiefs. |
 | **Gameplay** | Ball handling errors, faster passing, support play, real speed gaps, stamina by position, quick taps and new animations. |
 | **Kicking** | Aimed grubbers and cross-field kicks, longer bombs and punts, new kick-offs, drop-outs and kick-off returns. |
-| **Rules** | Current NRL rules, six again, captain's challenge, the Bunker, advantage, HIA, held up and a discipline meter. |
+| **Rules** | Current NRL rules, six again, captain's challenge, the Bunker, advantage, HIA and held up. |
 | **AI** | Smarter kick returns and attack, a sensible interchange bench, backs taking hit-ups and real line-ups. |
 | **Career** | Real seasons from 2026, a new career hub, today's players with real stats, and a World Cup 2026 mode. |
 | **Broadcast** | Fox League and Channel 9 style scoreboards, try replays, stat pop-ups and new menus. |

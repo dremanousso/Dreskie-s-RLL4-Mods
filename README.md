@@ -1,6 +1,6 @@
-# Dreskie's RLL4 Mods
+# Rugby League Live 27
 
-**One modpack for Rugby League Live 4 (PC, Steam) that brings the game up to today's NRL**, with its own launcher that installs it, keeps it up to date and looks after your saves.
+*Dreskie's RLL4 Mods.* **One modpack for Rugby League Live 4 (PC, Steam) that brings the game up to today's NRL**, with its own launcher that installs it, keeps it up to date and looks after your saves.
 
 ![The launcher](docs/launcher.png)
 

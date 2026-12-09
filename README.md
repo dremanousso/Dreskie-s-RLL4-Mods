@@ -33,6 +33,12 @@ That's it. **The launcher downloads the whole mod from here by itself** and inst
 
 The first time it downloads about 11 GB, so it takes a while. Leave the window open. Later updates are small and the launcher offers them when it opens.
 
+### Updating
+
+- **The mod:** open the launcher and press **INSTALL UPDATE** when it offers one.
+- **The launcher itself:** when a new launcher is out, a gold **Update launcher** link shows next to the version number at the top. Click it: the launcher downloads the new one itself and restarts. Your mods, saves and settings stay as they are.
+- **Launcher older than 0.2.6?** It doesn't have that link yet. Download `RLL4-Mod-Launcher.exe` once more with the link above and put it over your old one (same folder). After that the link does it for you.
+
 ### You need
 
 - Rugby League Live 4 on Steam, untouched (or modded only with Wouldy's Blobset tools, see below)
@@ -55,10 +61,11 @@ The first time it downloads about 11 GB, so it takes a while. Leave the window o
 - Saves are backed up before every install and every revert, and the very first backup (your saves before the mod) is kept for good.
 - The pack comes with a roster. The launcher asks before using it, keeps your own, and switches back any time.
 - **Revert to vanilla** takes every mod out again.
+- **Start with clean saves** (next to YOUR SAVES): if the game crashes when a match starts, or old edits from another mod tool keep coming back, this moves your saves aside and starts fresh. The old ones are kept. Turn Steam Cloud off for the game first, or Steam puts the old saves back.
 
 ## Already using Wouldy's Blobset tools?
 
-Do **not** verify the game in Steam first. Run the launcher and press **Keep my Wouldy mods**: it keeps your modded files, puts the game back to the original and lays your mods back on top of this modpack after the install. A switch turns them on or off.
+Do **not** verify the game in Steam first. Run the launcher and press **DOWNLOAD + INSTALL** (or **Keep my Wouldy mods**): it keeps your modded files, puts the game back to the original and lays your mods back on top of this modpack after the install. A switch turns them on or off.
 
 After that, add mods through the launcher. Running Create Blobset / Modify on top of the modpack would break it.
 
